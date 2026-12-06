@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/rlrun
+plugins: anyio-4.15.1
+collecting ... collected 28 items
+
+tests/test_all.py::test_gymnasium_api_checker PASSED                     [  3%]
+tests/test_all.py::test_reset_returns_valid_state PASSED                 [  7%]
+tests/test_all.py::test_observations_stay_in_unit_interval[low] PASSED   [ 10%]
+tests/test_all.py::test_observations_stay_in_unit_interval[medium] PASSED [ 14%]
+tests/test_all.py::test_observations_stay_in_unit_interval[high] PASSED  [ 17%]
+tests/test_all.py::test_episode_length_is_200 PASSED                     [ 21%]
+tests/test_all.py::test_same_seed_gives_identical_trajectory PASSED      [ 25%]
+tests/test_all.py::test_different_seeds_differ PASSED                    [ 28%]
+tests/test_all.py::test_fatigue_rises_with_human_and_recovers_with_ai PASSED [ 32%]
+tests/test_all.py::test_review_costs_less_fatigue_than_human PASSED      [ 35%]
+tests/test_all.py::test_ai_never_changes_fatigue_upward PASSED           [ 39%]
+tests/test_all.py::test_reward_matches_formula PASSED                    [ 42%]
+tests/test_all.py::test_always_ai_accuracy_matches_theory PASSED         [ 46%]
+tests/test_all.py::test_always_human_overloads_in_high_workload PASSED   [ 50%]
+tests/test_all.py::test_ai_is_stronger_on_easy_and_weaker_on_hard_tasks PASSED [ 53%]
+tests/test_all.py::test_tired_human_is_less_accurate PASSED              [ 57%]
+tests/test_all.py::test_overconfident_mode_inflates_confidence_but_not_accuracy PASSED [ 60%]
+tests/test_all.py::test_backlog_adds_delay PASSED                        [ 64%]
+tests/test_all.py::test_batched_evaluation_equals_sequential PASSED      [ 67%]
+tests/test_all.py::test_confidence_threshold_extremes PASSED             [ 71%]
+tests/test_all.py::test_linucb_learns_to_avoid_human_when_tired PASSED   [ 75%]
+tests/test_all.py::test_evaluate_returns_all_metrics PASSED              [ 78%]
+tests/test_all.py::test_trained_dqn_beats_best_baseline_on_medium PASSED [ 82%]
+tests/test_all.py::test_o5_target_in_results_file PASSED                 [ 85%]
+tests/test_all.py::test_flask_api PASSED                                 [ 89%]
+tests/test_all.py::test_play_against_agent_api PASSED                    [ 92%]
+tests/test_all.py::test_cifar10h_mode_environment PASSED                 [ 96%]
+tests/test_all.py::test_cifar10h_in_web_api PASSED                       [100%]
+
+============================== 28 passed in 5.80s ==============================
